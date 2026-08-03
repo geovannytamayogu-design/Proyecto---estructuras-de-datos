@@ -37,10 +37,11 @@ Colas.
 Cada estructura será utilizada según la necesidad del proceso que se quiera representar dentro del sistema.
 
 Integrantes
-Integrante	Usuario GitHub	Rol
-Geovanny Tamayo		 github.com/geovannytamayogu-design Desarrollo / Líder del repositorio
-Jhannier Marin		 github.com/jhanniermarinhi-bot Desarrollo / Desarrollo de estructuras de datos
-Jeronimo Flores  Desarrollo / Documentacion / Analisis del proyecto 
+
+Geovanny Tamayo		 github.com/geovannytamayogu-design Desarrollo /       Líder del repositorio
+Jhannier Marin		 github.com/jhanniermarinhi-bot Desarrollo /           Desarrollo de estructuras de datos
+Jeronimo Flores  Desarrollo / Documentacion /                            Analisis del proyecto 
+
 
 Información del proyecto: 
 
